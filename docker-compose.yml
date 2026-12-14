@@ -11,13 +11,13 @@ services:
     restart: unless-stopped
 
   victorialogs:
-    image: victoriametrics/victoria-logs:latest@sha256:7bec543b83cbff641e4b568c6f28d8e9cd779e4eab3add9f8806c32af23ea1e1
+    image: victoriametrics/victoria-logs:latest@sha256:66f069eca6c23ac2480e4344df62e70875834d90659d54897ab8ab46380ab673
     ports:
       - "9428:9428"
     restart: unless-stopped
 
   grafana:
-    image: grafana/grafana:latest@sha256:81556409ba48b2b922e0adb69a2511337d8ba7578f11962eefa6149a2d815101
+    image: grafana/grafana:latest@sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2
     ports:
       - "3000:3000"
     environment:
