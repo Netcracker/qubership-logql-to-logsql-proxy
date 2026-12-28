@@ -5,14 +5,14 @@ go 1.26.0
 require (
 	github.com/fasthttp/router v1.5.4
 	github.com/prometheus/client_golang v1.25.0
-	github.com/valyala/fasthttp v1.83.0
+	github.com/valyala/fasthttp v1.84.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
-	github.com/klauspost/compress v1.20.5 // indirect
+	github.com/klauspost/compress v1.21.0 // indirect
 	github.com/molecule-man/go-brrr v1.3.2-0.20261101111244-7f3bd1ff320b // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
